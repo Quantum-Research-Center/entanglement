@@ -50,9 +50,8 @@ def bar(source):
 
 
 def crumbs(source, title, middle=()):
-    """The breadcrumb every page starts with: Map, Research, then (address, label) steps, and the page itself."""
-    root = up(source)
-    items = [(root + 'map/index.html', 'Map'), (root + 'research/index.html', 'Research'), *middle]
+    """The breadcrumb every page starts with: Research, then (address, label) steps, and the page itself."""
+    items = [(up(source) + 'research/index.html', 'Research'), *middle]
     links = ''.join(f'<li><a href="{escape(href, quote=True)}">{escape(label)}</a></li>' for href, label in items)
     return (f'<nav class="breadcrumbs site-crumbs" aria-label="Breadcrumb"><ol>{links}'
             f'<li><span aria-current="page">{escape(title)}</span></li></ol></nav>')

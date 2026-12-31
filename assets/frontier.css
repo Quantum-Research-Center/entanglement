@@ -1,7 +1,7 @@
 /* Frontier maps: a static SVG map with a tools column and a detail column. */
 main>.breadcrumbs.site-crumbs:has(+.frontier-intro){margin:0;padding:12px 32px 0}
 .frontier-intro{padding:28px 32px 22px;display:flex;align-items:end;justify-content:space-between;gap:20px;font-family:var(--sans)}
-.frontier-intro h1{font:normal 40px/1.2 Georgia,serif;margin:4px 0 8px}
+.frontier-intro h1{font:400 40px/1.2 var(--reading-font);margin:4px 0 8px}
 .frontier-intro p{margin:0;color:var(--muted);font-size:14px;line-height:1.6}
 .frontier-count{font-size:12px!important;text-align:right}
 .frontier-workspace{display:grid;grid-template-columns:260px minmax(0,1fr) 320px;height:calc(100dvh - 120px);min-height:640px;border-block:1px solid var(--line);font:14px/1.6 var(--sans)}
@@ -68,7 +68,7 @@ main>.breadcrumbs.site-crumbs:has(+.frontier-intro){margin:0;padding:12px 32px 0
 .frontier-detail label{display:block;font-size:12px;color:var(--muted);margin-bottom:4px}
 .frontier-note{font:12px/1.6 var(--sans);color:var(--muted);padding:12px 32px;margin:0}
 .frontier-page{max-width:720px;margin:0 auto;padding:36px 20px 64px;font:16px/1.7 var(--sans)}
-.frontier-page h1{font:normal 34px/1.25 Georgia,serif;margin:6px 0 12px;color:var(--heading)}
+.frontier-page h1{font:400 34px/1.25 var(--reading-font);margin:6px 0 12px;color:var(--heading)}
 .frontier-page h2{font:600 15px/1.4 var(--sans);margin:28px 0 8px;color:var(--heading)}
 .frontier-page ul{padding-left:1.2em}
 .frontier-page li{margin-bottom:6px}

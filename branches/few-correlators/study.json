@@ -1,0 +1,19 @@
+{
+ "title": "What two correlators can certify",
+ "domain": "Detection of entanglement",
+ "question": "How much entanglement is guaranteed by the measured values of only two or three correlations of a pair of qubits?",
+ "why": "An experiment sees a few averages, never the state. The honest claim is the least entanglement of any state that agrees with them.",
+ "first": "Minimise the concurrence over all two-qubit states with given XX and ZZ correlations.",
+ "done": "Closed formulas for two and three correlators with states attaining them, and a proof that symmetrisation loses nothing.",
+ "stage": "question",
+ "opened": "2026-12-31",
+ "updated": "2026-12-31",
+ "results": [],
+ "open": [],
+ "log": [
+  {
+   "date": "2026-12-31",
+   "text": "The question was chosen and the branch opened."
+  }
+ ]
+}
